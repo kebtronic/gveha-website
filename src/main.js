@@ -29,49 +29,29 @@ desktopLayout.addEventListener('change', (event) => {
 
 document.documentElement.classList.add('js')
 
-async function updateLastModifiedDate() {
+function updateLastModifiedDate() {
   const dateElement = document.querySelector('#site-updated')
+  const lastModified = new Date(document.lastModified)
 
-  try {
-    const response = await fetch(window.location.pathname, {
-      method: 'HEAD',
-      cache: 'no-store',
-    })
-
-    if (!response.ok) {
-      throw new Error(`The page returned HTTP ${response.status}`)
-    }
-
-    const lastModifiedHeader = response.headers.get('Last-Modified')
-
-    if (!lastModifiedHeader) {
-      throw new Error('The server did not provide a Last-Modified header')
-    }
-
-    const lastModified = new Date(lastModifiedHeader)
-
-    if (Number.isNaN(lastModified.getTime())) {
-      throw new Error('The server provided an invalid Last-Modified date')
-    }
-
-    const timeZone = 'America/Detroit'
-    const dateParts = new Intl.DateTimeFormat('en-US', {
-      timeZone,
-      year: 'numeric',
-      month: '2-digit',
-      day: '2-digit',
-    }).formatToParts(lastModified)
-    const dateValues = Object.fromEntries(dateParts.map(({ type, value }) => [type, value]))
-
-    dateElement.dateTime = `${dateValues.year}-${dateValues.month}-${dateValues.day}`
-    dateElement.textContent = new Intl.DateTimeFormat('en-US', {
-      dateStyle: 'long',
-      timeZone,
-    }).format(lastModified)
-  } catch (error) {
+  if (Number.isNaN(lastModified.getTime())) {
     dateElement.textContent = 'date unavailable'
-    console.error('Unable to determine the website update date.', error)
+    console.error('Unable to determine the website update date from document.lastModified.')
+    return
   }
+
+  const dateParts = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/Detroit',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).formatToParts(lastModified)
+  const dateValues = Object.fromEntries(dateParts.map(({ type, value }) => [type, value]))
+
+  dateElement.dateTime = `${dateValues.year}-${dateValues.month}-${dateValues.day}`
+  dateElement.textContent = new Intl.DateTimeFormat('en-US', {
+    dateStyle: 'long',
+    timeZone: 'America/Detroit',
+  }).format(lastModified)
 }
 
 updateLastModifiedDate()
