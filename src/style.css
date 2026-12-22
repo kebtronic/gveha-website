@@ -34,7 +34,7 @@ html {
 body {
   min-width: 320px;
   margin: 0;
-  font-size: 15px;
+  font-size: 18px;
   line-height: 1.65;
 }
 
@@ -111,7 +111,7 @@ a:focus-visible {
 
 .brand-name {
   font-family: var(--font-heading);
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 800;
   line-height: 1.3;
 }
@@ -121,7 +121,7 @@ a:focus-visible {
   margin-top: 2px;
   color: var(--muted);
   font-family: var(--font-body);
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 500;
   letter-spacing: 0.02em;
 }
@@ -136,7 +136,7 @@ a:focus-visible {
   background: var(--paper);
   color: var(--green-dark);
   font: inherit;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
   cursor: pointer;
 }
@@ -175,7 +175,7 @@ a:focus-visible {
 .site-nav a {
   padding-block: 10px;
   color: #526259;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
   text-decoration: none;
   transition: color 160ms ease;
@@ -204,7 +204,7 @@ a:focus-visible {
 .eyebrow {
   margin: 0 0 12px;
   color: #718071;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: 0.13em;
   line-height: 1.5;
@@ -260,7 +260,7 @@ h3 {
   max-width: 450px;
   margin-bottom: 27px;
   color: var(--muted);
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.75;
 }
 
@@ -273,7 +273,7 @@ h3 {
   border-left: 2px solid var(--accent);
   background: #eef0e7;
   color: #526259;
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .history-note strong {
@@ -296,7 +296,7 @@ h3 {
   padding: 10px 17px;
   border: 1px solid transparent;
   border-radius: 5px;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
   text-decoration: none;
   transition: background-color 160ms ease, transform 160ms ease;
@@ -317,7 +317,7 @@ h3 {
 
 .text-link {
   color: var(--green);
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
   text-decoration: none;
   transition: color 160ms ease;
@@ -371,7 +371,7 @@ h3 {
   border-radius: 3px;
   background: var(--paper);
   color: var(--ink);
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 700;
 }
 
@@ -424,19 +424,19 @@ h3 {
 
 .speed-copy .eyebrow {
   margin-bottom: 2px;
-  font-size: 10px;
+  font-size: 14px;
 }
 
 .speed-copy h2 {
   margin-bottom: 2px;
-  font-size: 17px;
+  font-size: 19px;
   font-weight: 700;
 }
 
 .speed-copy p:last-child {
   margin-bottom: 0;
   color: #5d6e63;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .speed-copy strong {
@@ -476,7 +476,7 @@ h3 {
   max-width: 330px;
   margin-bottom: 3px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.6;
 }
 
@@ -504,7 +504,7 @@ h3 {
   border: 1px solid rgb(255 255 255 / 24%);
   border-radius: 3px;
   color: #e2eadc;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: 0.04em;
 }
@@ -512,7 +512,7 @@ h3 {
 .featured-date {
   margin: 29px 0 6px;
   color: #c7d7c6;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -521,7 +521,7 @@ h3 {
 .featured-news h3 {
   margin-bottom: 9px;
   color: white;
-  font-size: 22px;
+  font-size: 24px;
   font-weight: 600;
   letter-spacing: -0.025em;
 }
@@ -530,7 +530,7 @@ h3 {
   max-width: 290px;
   margin-bottom: 24px;
   color: #d3ddd2;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .button-light {
@@ -552,7 +552,7 @@ h3 {
 
 .archive-card h3 {
   margin: 0 0 11px;
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 700;
 }
 
@@ -573,7 +573,7 @@ h3 {
   justify-content: space-between;
   gap: 12px;
   color: #44544a;
-  font-size: 13px;
+  font-size: 15px;
   text-decoration: none;
   transition: color 160ms ease;
 }
@@ -586,7 +586,7 @@ h3 {
 
 .link-arrow {
   color: #8d9a8d;
-  font-size: 15px;
+  font-size: 17px;
 }
 
 .resources-section {
@@ -625,13 +625,13 @@ h3 {
 
 .resource-copy strong {
   color: var(--ink);
-  font-size: 14px;
+  font-size: 16px;
   transition: color 160ms ease;
 }
 
 .resource-copy > span {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .guideline-grid {
@@ -653,20 +653,20 @@ h3 {
 .guideline-number {
   color: #a4af9d;
   font-family: var(--font-heading);
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
 }
 
 .guideline-card h3 {
   margin: 0 0 5px;
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 700;
 }
 
 .guideline-card p {
   margin-bottom: 0;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .safety-card {
@@ -690,12 +690,12 @@ h3 {
 
 .safety-main .eyebrow {
   margin-bottom: 6px;
-  font-size: 10px;
+  font-size: 14px;
 }
 
 .safety-main h3 {
   margin-bottom: 8px;
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 700;
   letter-spacing: -0.02em;
 }
@@ -704,7 +704,7 @@ h3 {
   max-width: 570px;
   margin-bottom: 0;
   color: #5d6e63;
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .safety-link {
@@ -715,14 +715,14 @@ h3 {
   padding-left: 25px;
   border-left: 1px solid #d6ddcf;
   color: var(--green);
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
   text-decoration: none;
 }
 
 .safety-link span {
   color: var(--muted);
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 400;
 }
 
@@ -762,11 +762,11 @@ h3 {
   flex: 1;
   gap: 1px;
   margin: 0;
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .wildlife-note p strong {
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .wildlife-note p span {
@@ -775,7 +775,7 @@ h3 {
 
 .wildlife-note > a {
   color: var(--green);
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
   text-decoration: none;
 }
@@ -811,19 +811,19 @@ h3 {
 .contact-intro > p:not(.eyebrow, .dues-link) {
   margin-bottom: 21px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .dues-link {
   margin: 17px 0 0;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 14px;
   line-height: 1.8;
 }
 
 .dues-link a {
   color: var(--green);
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
@@ -846,7 +846,7 @@ h3 {
 .board-list dt {
   margin-bottom: 3px;
   color: #718071;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -855,7 +855,7 @@ h3 {
 .board-list dd {
   margin: 0;
   font-family: var(--font-heading);
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 600;
 }
 
@@ -874,7 +874,7 @@ h3 {
 
 .footer-inner > a {
   color: #f5f5ec;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
   text-decoration: none;
   transition: color 160ms ease;
@@ -883,7 +883,7 @@ h3 {
 .footer-inner p {
   margin-bottom: 0;
   color: #c2cec1;
-  font-size: 11px;
+  font-size: 13px;
 }
 
 @media (max-width: 760px) {
@@ -907,7 +907,7 @@ h3 {
 
   .site-nav a {
     padding-block: 5px;
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .js .header-inner {
@@ -945,7 +945,7 @@ h3 {
   .js .site-nav a {
     padding-block: 10px;
     border-top: 1px solid var(--line);
-    font-size: 13px;
+    font-size: 14px;
   }
 
   .hero {
@@ -970,7 +970,7 @@ h3 {
   .map-card-label,
   .map-card-link {
     left: 10px;
-    font-size: 9px;
+    font-size: 12px;
   }
 
   .map-card-label {
@@ -1009,7 +1009,7 @@ h3 {
 
 @media (max-width: 560px) {
   body {
-    font-size: 14px;
+    font-size: 16px;
   }
 
   .shell {
@@ -1021,11 +1021,11 @@ h3 {
   }
 
   .site-nav a {
-    font-size: 11px;
+    font-size: 14px;
   }
 
   .js .site-nav a {
-    font-size: 13px;
+    font-size: 14px;
   }
 
   .hero {
@@ -1040,7 +1040,7 @@ h3 {
 
   .hero-intro {
     max-width: 360px;
-    font-size: 14px;
+    font-size: 16px;
   }
 
   .hero-actions {
@@ -1050,7 +1050,7 @@ h3 {
   .button {
     min-height: 44px;
     padding-inline: 13px;
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .map-card {
@@ -1084,7 +1084,7 @@ h3 {
   }
 
   .speed-copy h2 {
-    font-size: 15px;
+    font-size: 17px;
   }
 
   .speed-link {
@@ -1149,7 +1149,7 @@ h3 {
   }
 
   .safety-main h3 {
-    font-size: 16px;
+    font-size: 18px;
   }
 
   .safety-link {
@@ -1182,13 +1182,24 @@ h3 {
   }
 
   .board-list dd {
-    font-size: 13px;
+    font-size: 15px;
   }
 
   .footer-inner {
     align-items: flex-start;
     flex-direction: column;
     gap: 6px;
+  }
+}
+
+@media (max-width: 360px) {
+  .js .header-inner {
+    flex-wrap: wrap;
+    row-gap: 8px;
+  }
+
+  .js .menu-toggle {
+    margin-left: auto;
   }
 }
 
